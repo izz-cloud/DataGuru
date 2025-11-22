@@ -1,0 +1,16 @@
+Akurasi: 93.33%
+
+Confusion Matrix:
+[[1933  122]
+ [ 166 2096]]
+
+Classification Report:
+              precision    recall  f1-score   support
+
+     negatif       0.92      0.94      0.93      2055
+     positif       0.94      0.93      0.94      2262
+
+    accuracy                           0.93      4317
+   macro avg       0.93      0.93      0.93      4317
+weighted avg       0.93      0.93      0.93      4317
+
